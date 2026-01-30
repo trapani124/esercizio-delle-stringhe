@@ -1,0 +1,31 @@
+<html>
+
+    <head>
+        <title>bottone</title>
+    </head>
+
+    <body>
+        
+        <p>apparirà un avviso che ti informa che non hai scritto "ciao"Se scrivi "ciao", apparirà un avviso che ti informa che è stato riconosciuto; in caso contrario, un avviso .”</p>
+
+        <input type="text" name=" Ciao" id="Ciao">
+
+        <button onclick="Alert()">Alert</button>
+
+
+        <script>
+
+            function Alert() {
+            let Hello = document.getElementById("Hello").value
+
+            if ((Hello === "Hello")){
+                alert('"il saluto e stato riconosciuto"')
+            }
+            else{
+                alert('"il saluto non e stato riconosciuto"')
+            }
+        }
+
+        </script>
+
+    </body>
